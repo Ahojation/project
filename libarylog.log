@@ -1,0 +1,30 @@
+2026-07-20 21:14:59,816 - app.py - INFO - the book insert whiht name=1 and type =1 book section = 1
+2026-07-20 21:15:41,647 - app.py - CRITICAL - the worker with code=2 was deleted
+2026-07-20 21:16:25,791 - app.py - CRITICAL - the book with code = 2 was deleted
+2026-07-20 21:16:52,079 - app.py - INFO - the book insert whiht name=1 and type =1 book section = 1
+2026-07-20 21:17:22,189 - app.py - CRITICAL - the libary member with code=3 was deleted
+2026-07-20 21:17:43,496 - app.py - CRITICAL - the libary member error with code=1 was deleted
+2026-07-21 16:26:49,782 - models.py - INFO - the book with code=1 was updated the new section = 2
+2026-07-21 16:27:40,254 - models.py - INFO - the book with code=1 was updated the new section = 12
+2026-07-21 16:28:39,199 - models.py - INFO - the book with code=1 was updated the new section = 12
+2026-07-21 21:12:36,260 - models.py - INFO - the worker with code =1 was updated the new name = 
+2026-07-21 21:13:02,526 - models.py - INFO - the worker with code =1 was updated the new name = qw
+2026-07-21 21:13:02,527 - models.py - INFO - the worker with code =1 was updated the new family = qw
+2026-07-21 21:13:02,527 - models.py - INFO - the worker with code =1 was updated the new name = qw
+2026-07-21 21:13:02,528 - models.py - INFO - the worker with code =1 was updated the new name = qw
+2026-07-21 21:37:00,041 - app.py - INFO - no code send to update libary member!
+2026-07-21 21:39:48,936 - app.py - INFO - no code send to update libary member!
+2026-07-21 21:40:07,728 - app.py - INFO - no code send to update libary member!
+2026-07-21 21:40:33,803 - models.py - INFO - the libary member with code =1 was updated the new level = qw
+2026-07-21 21:40:49,314 - models.py - INFO - the libary member with code =1 was updated the new name = qw
+2026-07-21 21:40:49,315 - models.py - INFO - the libary member with code =1 was updated the new family = qw
+2026-07-21 21:40:49,316 - models.py - INFO - the libary member with code =1 was updated the new level = qw
+2026-07-21 22:02:35,768 - app.py - INFO - the LME insert whiht lcode=1 and type =1  reason = dirty books
+2026-07-21 22:03:13,064 - app.py - INFO - the worker insert whiht name=ali and family =reza worker section = 12 and reasp=aqsw
+2026-07-21 22:05:26,616 - app.py - INFO - the worker insert whiht name=ali and family =wq worker section = wq and reasp=wq
+2026-07-21 22:08:32,326 - models.py - INFO - the libary member error with code =2 was updated worker code = 3
+2026-07-21 22:08:47,629 - models.py - INFO - the libary member error with code =2 was updated the reason = qw
+2026-07-21 22:22:35,954 - app.py - INFO - the black list insert whiht bcode=1 and reason =cut books black list Start time = 2026/9/9 and finish time = 2067/8/9
+2026-07-21 22:22:44,614 - app.py - INFO - the black list insert whiht bcode=1 and reason =qw black list Start time =  and finish time = 
+2026-07-21 22:23:22,099 - models.py - INFO - the black list with code =1 was updated the new Ftime = 2070
+2026-07-21 22:24:35,205 - models.py - INFO - the black list with code =2 was updated the new Ftime = 2089
